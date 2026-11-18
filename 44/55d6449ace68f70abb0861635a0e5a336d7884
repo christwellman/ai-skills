@@ -1,0 +1,19 @@
+pr-body/guard/opencode-pr-body-guard.js
+  s_6b61eedd5c5861::t_61549ca68416dc 11-24,26,28-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4455d6449ace68f70abb0861635a0e5a336d7884",
+  "prompts": {},
+  "sessions": {
+    "s_6b61eedd5c5861": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e165c24f7ffewJJS41B9T1l8sL",
+        "model": "unknown"
+      },
+      "human_author": "Chris Twellman <ctwellma@cisco.com>"
+    }
+  }
+}
