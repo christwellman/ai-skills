@@ -1,0 +1,19 @@
+README.md
+  s_1963c0fe511890::t_6de8f61ac43a49 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "330f7442769c824c2dc9979e21c2213494086a04",
+  "prompts": {},
+  "sessions": {
+    "s_1963c0fe511890": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1036f6c-74f5-4dd9-89b3-4f61253b18be",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Chris Twellman <ctwellma@cisco.com>"
+    }
+  }
+}
