@@ -1,0 +1,21 @@
+pr-body/CREDITS.md
+  s_6a75169cdb89ec::t_328d2490f5c1fe 13
+pr-body/SKILL.md
+  s_6a75169cdb89ec::t_7302f64ef43114 20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb6dfb82a2cc881b19f139c1bcbf20980830c094",
+  "prompts": {},
+  "sessions": {
+    "s_6a75169cdb89ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1b8cade-8b3b-4fbe-aa87-90b7c3f90861",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Chris Twellman <ctwellma@cisco.com>"
+    }
+  }
+}
