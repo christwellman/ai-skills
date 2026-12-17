@@ -1,0 +1,21 @@
+intake/SKILL.md
+  s_1963c0fe511890::t_8464e6e34152c1 1-156
+intake/REFERENCE.md
+  s_1963c0fe511890::t_30dc249967b895 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6751f49a9dd7a90d898b7a0fb451b5f01e16db5",
+  "prompts": {},
+  "sessions": {
+    "s_1963c0fe511890": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1036f6c-74f5-4dd9-89b3-4f61253b18be",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Chris Twellman <ctwellma@cisco.com>"
+    }
+  }
+}
