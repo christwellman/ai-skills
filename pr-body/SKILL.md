@@ -17,10 +17,9 @@ Write a PR body that a reviewer can check fast. Then open the PR on the user's y
 | 1 | Read the repo's `CLAUDE.md` or `AGENTS.md`. Obey its PR rules (for example `Closes #N` lines, changelog wording, merge rules). Use its domain terms. If `GLOSSARY.md` exists, use its terms too. |
 | 2 | Find the base branch. Read `git log <base>..HEAD` and `git diff <base>...HEAD`. |
 | 3 | Find the host: run `git remote get-url origin`. If the host is not `github.com`, pass `--hostname <host>` to `gh` (for example a GitHub Enterprise host). |
-| 4 | Find the task. If `HARBOR_ATTEMPT_ID` is set, or the branch, commits, or chat name an `H-xxxx` handle, add the Task line. Otherwise omit it. Do not ask. |
-| 5 | Collect evidence (see Evidence). Run only read-only checks. Do not run a load or DDL to get evidence. |
-| 6 | Draft the body with the template. Show the title and body to the user. |
-| 7 | On the user's yes, push the branch if needed and run `gh pr create --title "<title>" --body-file <file>`. Give the user the PR URL. |
+| 4 | Collect evidence (see Evidence). Run only read-only checks. Do not run a load or DDL to get evidence. |
+| 5 | Draft the body with the template. Show the title and body to the user. |
+| 6 | On the user's yes, push the branch if needed and run `gh pr create --title "<title>" --body-file <file>`. Give the user the PR URL. |
 
 Never merge the PR. Never request reviewers unless the user names them.
 
@@ -30,7 +29,6 @@ A guard (`guard/check_pr_command.py`) blocks `gh pr create` and `gh pr edit --bo
 
 ```markdown
 **Impact:** <one plain-English sentence: what changes for stakeholders or dashboard users>
-**Task:** H-xxxx            <!-- only when a Harbor task exists -->
 
 ## Summary
 

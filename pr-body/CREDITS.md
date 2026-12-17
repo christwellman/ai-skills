@@ -10,7 +10,7 @@ The upstream Summary section's menu of visuals and its placement guidance came f
 |---|---|
 | Scope | Drafts the body, then opens the PR with `gh` on the user's yes |
 | Host | Detects github.com or GitHub Enterprise from the remote |
-| Header | Adds a plain-English Impact line and an optional Harbor Task line |
+| Header | Adds a plain-English Impact line |
 | Summary | DAG task graph, table lineage, column diff, SQL pseudocode |
 | Evidence | Snowflake before/after, Airflow run proof, tests; aggregates only |
 | Merge Danger | Required Downstream list; ETL one-way door rules |
